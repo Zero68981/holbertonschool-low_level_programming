@@ -2,7 +2,9 @@
 #define HASH_TABLES_H
 
 #include <string.h>
+#include <stdlib.h>
 #include "hash_tables.h"
+
 
 /**
  * struct hash_node_s - Node of a hash table
